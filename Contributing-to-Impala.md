@@ -13,7 +13,7 @@ We created Impala so that all developers can build their SQL applications for Ha
 To get started, visit the [Impala documentation](http://www.cloudera.com/content/support/en/documentation/cloudera-impala/cloudera-impala-documentation-v1-latest.html) page. This site provides the information you need to run queries and write applications for Impala.
 
 ## Contribute to the Code
-And finally one of the most direct ways to help the Impala project is contributing code. You will need to submit a signed Individual Contributor License Agreement (ICLA) or Corporate Contributor License Agreement (CCLA) to cla@cloudera.com.
+And finally one of the most direct ways to help the Impala project is contributing code. You will need to submit a signed [Individual Contributor License Agreement (ICLA)] or [Corporate Contributor License Agreement (CCLA)] to cla@cloudera.com.
 
 Another way to engage with Impala is around the projects that build around the core Impala engine such as efforts that extend the language via user-defined-functions like [MADlib](http://www.cloudera.com/content/support/en/documentation/cloudera-impala/cloudera-impala-documentation-v1-latest.html), integrating technologies with Impala like [RImpala](http://www.cloudera.com/content/support/en/documentation/cloudera-impala/cloudera-impala-documentation-v1-latest.html), or advancing the [Parquet file format](http://www.cloudera.com/content/support/en/documentation/cloudera-impala/cloudera-impala-documentation-v1-latest.html).
 
