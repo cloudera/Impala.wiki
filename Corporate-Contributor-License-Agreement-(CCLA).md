@@ -17,8 +17,7 @@ Cloudera, Inc.
    copyright and patent licenses thereto.
 
    If you have not already done so, please complete and send an original
-   signed Agreement to Cloudera, Inc., 210 Portage Ave, Palo Alto, CA
-   94306, U.S.A. If necessary, you may send it by
+   signed Agreement to Cloudera, Inc., 1001 Page Mill Rd, Palo Alto, CA 94305, U.S.A. If necessary, you may send it by
    facsimile to Cloudera at 1-888-789-1488. Please read this
    document carefully before signing and keep a copy for your records.
 
