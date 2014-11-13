@@ -3,7 +3,7 @@
 Thanks for your interest in Impala! Below are some ways you can get involved in the Impala project. For background on Impala, please see the [homepage](http://www.cloudera.com/content/support/en/documentation/cloudera-impala/cloudera-impala-documentation-v1-latest.html).
 
 ## Report Bugs
-One of the easiest and most effective ways you can help improve Impala is to try it out and file bugs. We use [JIRA](http://www.cloudera.com/content/support/en/documentation/cloudera-impala/cloudera-impala-documentation-v1-latest.html) to track all our bugs. Please use JIRA in preference to Github issues (which we will simply have to move to JIRA manually).  
+One of the easiest and most effective ways you can help improve Impala is to try it out and file bugs. We use [JIRA](https://issues.cloudera.org/browse/IMPALA) to track all our bugs. Please use JIRA in preference to Github issues (which we will simply have to move to JIRA manually).  
 
 Please note that we can't guarantee that any particular bug will be fixed in any particular release.
 
