@@ -1,5 +1,3 @@
-# Contribution Guidelines
-
 Thanks for your interest in Impala!
 
 Impala is an Apache-licensed open-source SQL query engine for data stored in Apache Hadoop clusters. It is primarily developed by the core Impala engineering team at Cloudera, but we welcome contributions. This document contains some guidelines for contributing to Impala, and suggestions for the kind of contributions you can make.
