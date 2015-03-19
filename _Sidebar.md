@@ -10,3 +10,7 @@
 ### Useful Links
 - [[Impala JIRA|http://issues.cloudera.org/browse/IMPALA]]
 - [[Gerrit code review|http://gerrit.cloudera.org:8080]]
+
+### Mailing Lists
+- [[Developer mailing list|https://groups.google.com/a/cloudera.org/forum/#!forum/impala-dev]]
+- [[User mailing list|https://groups.google.com/a/cloudera.org/forum/#!forum/impala-user]]
