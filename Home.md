@@ -1,14 +1,18 @@
-# Welcome!
+# Welcome to Impala
 
-Thanks for your interest in Impala!
+Lightning-fast, distributed [[SQL|http://en.wikipedia.org/wiki/SQL]] queries for data stored in Apache Hadoop clusters. 
 
-Impala is an Apache-licensed open-source SQL query engine for data stored in Apache Hadoop clusters. This is the wiki for Impala's Github repository. 
+Impala is a modern, massively-distributed, massively-parallel, C++ query engine that lets you analyze, transform and combine data from a variety of data sources:
 
-## Useful links
+* Best of breed performance and scalability.
+* Support for data stored in [[HDFS|https://hadoop.apache.org/]], [[Apache HBase|http://hbase.apache.org/]] and [[Amazon S3|http://aws.amazon.com/s3/]]. 
+* Wide analytic SQL support, including window functions and subqueries.
+* On-the-fly code generation using [[LLVM|http://llvm.org/]] to generate CPU-efficient code tailored specifically to each individual query.
+* Support for the most commonly-used Hadoop file formats, including the [[Apache Parquet|https://parquet.incubator.apache.org/]] (incubating) project.
+* Apache-licensed, 100% open source.
 
-The [Impala project homepage](http://impala.io).
+## More about Impala
 
-An [introduction to contributing to Impala](https://github.com/cloudera/Impala/wiki/Contributing-to-Impala).
+To learn more about Impala as a business user, or to try Impala live or in a VM, please visit the [[Impala homepage|http://impala.io/index.html]].
 
-The Impala [JIRA bug and feature tracker](http://issues.cloudera.org/browse/IMPALA).
-
+This wiki is intended for developers interested in building Impala, learning about Impala's architecture and implementation or contributing - patches or otherwise - to the Impala project. For more information, check out the links in the sidebar, particularly [[Contributing to Impala]] and the [[developer mailing list|https://groups.google.com/a/cloudera.org/forum/#!forum/impala-dev]].
