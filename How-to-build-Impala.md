@@ -1,6 +1,6 @@
 These instructions are for building Impala on Ubuntu 14.04. 
 
-First make sure you have all the [[prerequisites]] for Impala installed and ready.
+First make sure you have all the [[prerequisites|Build prerequisites]] for Impala installed and ready.
 
 ## Building Impala
 
