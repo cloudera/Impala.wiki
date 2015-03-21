@@ -1,7 +1,4 @@
-
-## Prerequisites
-
-These instructions are for building Impala on Ubuntu 14.04. 
+These instructions are installing the preqrequisite packages and configuration for Impala on Ubuntu 14.04. 
 
 ### Java
     sudo add-apt-repository ppa:webupd8team/java -y
