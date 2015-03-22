@@ -8,7 +8,7 @@ First make sure you have all the [[prerequisites|Build prerequisites]] for Impal
 
 Make sure you have set up the Impala environment by running:
 
-   . ${IMPALA_HOME}/bin/impala-config.sh
+    . ${IMPALA_HOME}/bin/impala-config.sh
 
 ##### Building Impala for the first time
 
