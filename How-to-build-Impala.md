@@ -42,8 +42,25 @@ To fully rebuild the Java-side frontend, run:
 
     ${IMPALA_HOME}/bin/testdata/run-all.sh
 
+This script starts a full set of local services including HDFS, HBase, Hive and ZooKeeper, amongst other things. If you have trouble starting this script, check the log files in `${IMPALA_HOME}/cluster_logs/` for clues.
+
 ### Starting the Impala cluster
 
 The following command will start an Impala cluster with 3 Impala demons, one Statestore and one Catalog demon.
 
     ${IMPALA_HOME}/bin/start-impala-cluster.sh
+
+### Check that everything's working
+
+    (15:21:20@desktop) ~/src/cloudera/impala (cdh5-2.2.0_5.4.x) $ impala-shell.sh -q"SELECT version()"
+    Starting Impala Shell without Kerberos authentication
+    Connected to localhost:21000
+    Server version: impalad version 2.2.0-INTERNAL DEBUG (build 47c90e004aecb928a37b926080098d30b96b4330)
+    Query: select version()
+    +---------------------------------------------------------------------------------------+
+    | version()                                                                             |
+    +---------------------------------------------------------------------------------------+
+    | impalad version 2.2.0-INTERNAL DEBUG (build 47c90e004aecb928a37b926080098d30b96b4330) |
+    | Built on Sun, Mar 22 15:22:57 PDT 2015                                                |
+    +---------------------------------------------------------------------------------------+
+    Fetched 1 row(s) in 0.05s
