@@ -11,6 +11,7 @@
 - [[Impala JIRA|http://issues.cloudera.org/browse/IMPALA]]
 - [[Gerrit code review|http://gerrit.cloudera.org:8080]]
 - [[Google C++ style guide|http://google-styleguide.googlecode.com/svn/trunk/cppguide.html]]
+- [[Reading list]]
 
 ### Mailing Lists
 - [[Developer mailing list|https://groups.google.com/a/cloudera.org/forum/#!forum/impala-dev]]
