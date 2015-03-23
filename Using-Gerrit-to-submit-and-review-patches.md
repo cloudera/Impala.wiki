@@ -31,7 +31,7 @@ To set up Gerrit as a git remote for your Impala repository, do the following:
 
 ### Install the Gerrit pre-commit hook
 
-Gerrit keeps track of different patches by generating a unique ChangeId that is constant over all iterations of a patch (obviously the Git hash won't do, since that changes every time the patch changes). That ChangeId is appended to every commit message:
+Gerrit keeps track of different patches by generating a unique `Change-Id` that is constant over all iterations of a patch (obviously the Git hash won't do, since that changes every time the patch changes). That `Change-Id` is appended to every commit message:
 
     IMPALA-1726: Move JNI / Thrift utilities to separate header
 
@@ -41,13 +41,13 @@ Gerrit keeps track of different patches by generating a unique ChangeId that is 
 
     Change-Id: I4d97f1816b24149d9163dce59f31b2afe2642b11
 
-Gerrit provides a "pre-commit hook" that automates ChangeId generation. Installing it is very easy:
+Gerrit provides a "pre-commit hook" that automates `Change-Id` generation. Installing it is very easy:
 
     cd ${IMPALA_HOME}
     curl -o .git/hooks/commit-msg http://gerrit.cloudera.org:8080/tools/hooks/commit-msg
     chmod u+x .git/hooks/commit-msg
 
-After the hook is installed, every commit you make will get its own ChangeId. Without it, Gerrit will reject all patches.
+After the hook is installed, every commit you make will get its own `Change-Id`. Without it, Gerrit will reject all patches.
 
 ### Submitting a patch
 
