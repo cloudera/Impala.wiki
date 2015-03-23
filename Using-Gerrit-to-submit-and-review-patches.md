@@ -1,8 +1,10 @@
-The Impala project uses [[Gerrit|https://code.google.com/p/gerrit/]] for all code reviews. Gerrit is a git-based code review tool. The Impala project Gerrit server is [[here|http://gerrit.cloudera.org:8080]]. 
+## What is Gerrit?
+
+The Impala project uses [[Gerrit|https://code.google.com/p/gerrit/]] for all our code reviews. Gerrit is a [[git|http://en.wikipedia.org/wiki/Git_%28software%29]]-based code review tool. The Impala project Gerrit server is [[here|http://gerrit.cloudera.org:8080]]. 
 
 ## Logging in
 
-To authenticate with Impala's Gerrit server, you'll need a Github account. Once you have one, logging in to Gerrit is as easy as clicking 'Github Sign-in' in the top-right corner. 
+To authenticate with Impala's Gerrit server, you'll need a [[Github|http://www.github.com]] account. Once you have one, logging in to Gerrit is as easy as clicking 'Github Sign-in' in the top-right corner. 
 
 You will need to authorize Gerrit to access some details of your Github account, and then you should be brought back to the Gerrit homepage. Unfortunately, there's a bug in the Gerrit OAuth plugin that will send you to a page that gives a 404 error. You'll need to manually go back to [[http://gerrit.cloudera.org:8080]], and at that point you should be signed in as 'Anonymous Coward (X)'.
 
