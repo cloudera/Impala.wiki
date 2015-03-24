@@ -64,7 +64,7 @@ Finally, please write a good, clear commit message, with a short, descriptive ti
 
 ### Review
 
-When you have a patch that you consider ready for submission, submit it to our code review tool called Gerrit (see this page [TODO: link] for details). You’ll see an e-mail go out to the impala-dev@cloudera.org list.
+When you have a patch that you consider ready for submission, submit it to our code review tool called Gerrit (see [[Using Gerrit to submit and review patches|https://github.com/cloudera/Impala/wiki/Using-Gerrit-to-submit-and-review-patches]] for details). You’ll see an e-mail go out to the impala-dev@cloudera.org list.
 
 As time permits, someone from the core team will review your patch. You will likely need to submit an updated patch with some changes - reply to all the comments in Gerrit at the same time (mark as ‘Done’ those suggestions that you’ve taken without further comment). This process can go back and forth for a while - please don’t be discouraged, you’ll see it happens with all patches!
 
