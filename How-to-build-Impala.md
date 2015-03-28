@@ -12,6 +12,8 @@ Make sure you have set up the Impala environment by running:
 
 ##### Building Impala for the first time
 
+> **Important**: Impala depends on the Boost libraries `regex-mt`, `system-mt` and `filesystem-mt`. In newer versions of Boost, the libraries with the `-mt` suffix don't exist, since the base libraries have been made thread-safe. Impala will not compile correctly on these systems unless you apply [[this patch|https://github.com/henryr/Impala/commit/22eda29adeeb674d5a516ac2f19a4b6ca4d8240b]]. See [[IMPALA-1925|https://issues.cloudera.org/browse/IMPALA-1925]] for more details.
+
 The first time only, do:
 
     ${IMPALA_HOME}/buildall.sh -skiptests -build_shared_libs -format
