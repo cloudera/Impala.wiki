@@ -14,7 +14,7 @@ Bug reports are best when they contain a precise description of the problem, a m
 
 As with other open source communities, the best way to engage is to start small, by fixing some bugs or contributing small features. By doing so, you will earn a reputation as a contributor of high-quality patches, you will get to know the Impala community, and you will become familiar with our process for contribution.
 
-If you’re looking for inspiration, Impala has a [very active JIRA instance](http://issues.cloudera.org/browse/IMPALA). We have labelled some JIRA tickets with ‘ramp-up-task’ - these are ideal for someone who is looking to learn the codebase. 
+If you’re looking for inspiration, Impala has a [very active JIRA instance](http://issues.cloudera.org/browse/IMPALA). We have labelled some JIRA tickets with ‘[[ramp-up-task|https://issues.cloudera.org/secure/IssueNavigator.jspa?reset=true&jqlQuery=project+%3D+10141+AND+labels+%3D+ramp-up-task]]’ - these are ideal for someone who is looking to learn the codebase. 
 
 Impala is extremely actively developed, and all parts of the code are changing quickly as we work to meet Impala’s roadmap and provide the features our customers need. We are therefore very unlikely to be able to accept large, unsolicited patches into the codebase. If you are considering undertaking a substantial piece of work, please be forewarned: we cannot guarantee that we will be able to accept it, or that we will have the time to review it. If you are unsure, please ask before you start work. 
 
