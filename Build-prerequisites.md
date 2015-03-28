@@ -35,6 +35,7 @@ Edit `/etc/postgresql/*/main/pg_hba.conf` as root. In the following lines at the
     sudo -u postgres psql postgres
 
 Then, at the `postgres` command prompt:
+    
     CREATE ROLE hiveuser LOGIN PASSWORD 'password';
     ALTER ROLE hiveuser WITH CREATEDB;
 
