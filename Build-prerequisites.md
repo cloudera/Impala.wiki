@@ -65,7 +65,7 @@ Then, at the `postgres` command prompt:
 Put these in your `.bashrc` or elsewhere:
 
     export JAVA_HOME=/usr/lib/jvm/java-7-oracle
-    export IMPALA_HOME=YOUR_PATH/ImpalaToGo
+    export IMPALA_HOME=<path to Impala>
     export BOOST_LIBRARYDIR=/usr/lib/x86_64-linux-gnu
     export LD_LIBRARY_PATH=/usr/lib/x86_64-linux-gnu
     export LC_ALL="en_US.UTF-8"
