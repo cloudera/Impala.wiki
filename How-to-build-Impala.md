@@ -50,7 +50,7 @@ This script starts a full set of local services including HDFS, HBase, Hive and 
 
 The following command will start an Impala cluster with 3 Impala demons, one Statestore and one Catalog demon.
 
-    ${IMPALA_HOME}/bin/start-impala-cluster.sh
+    ${IMPALA_HOME}/bin/start-impala-cluster.py
 
 ### Check that everything's working
 
