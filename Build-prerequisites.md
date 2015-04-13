@@ -1,23 +1,47 @@
-These instructions are installing the preqrequisite packages and configuration for Impala on Ubuntu 14.04. 
+These instructions are installing the preqrequisite packages and configuration for Impala. Currently we have guides for building on Ubuntu 14.04 and CentOs 6.5. 
 
 ### Java
+Download the Oracle Java 7 JDK. 
+
+On Ubuntu 14.04 this can be done with the following commands:    
+    
     sudo add-apt-repository ppa:webupd8team/java -y
     sudo apt-get update -y
 
     # Will have to agree to License
     sudo apt-get install oracle-jdk7-installer -y
+
+
+On CentOs 6.5, [this page has a good guide.](https://www.digitalocean.com/community/tutorials/how-to-install-java-on-centos-and-fedora)
+
 ---
-### Misc. packages
-    sudo apt-get install git build-essential cmake bison flex pkg-config libsasl2-dev autoconf automake libtool maven subversion doxygen libbz2-dev zlib1g-dev  python-setuptools python-dev libssl-dev -y
+### Required packages
+On Ubuntu 14.04
+    
+    sudo apt-get install git build-essential cmake bison flex pkg-config libsasl2-dev autoconf automake libtool maven subversion doxygen libbz2-dev zlib1g-dev  python-setuptools python-dev libssl-dev libboost-all-dev postgresql -y
+
+On CentOs 6.5
+    
+    sudo yum groupinstall "Development Tools"
+    sudo yum -y install git ant boost-test boost-program-options libevent-devel automake libtool flex bison gcc-c++ openssl-devel make cmake doxygen.x86_64 glib-devel boost-devel python-devel bzip2-devel svn libevent-devel krb5-workstation openldap-devel db4-devel python-setuptools python-pip cyrus-sasl* postgresql postgresql-server ant-nodeps lzo-devel lzop
 ---
-### Boost
-    sudo apt-get install libboost-all-dev -y
----
-### Postgresql
-    sudo apt-get install postgresql -y
 
 ##### Configuring Postgresql
-Edit `/etc/postgresql/*/main/pg_hba.conf` as root. In the following lines at the end of the file, change `peer` or `ident` to `trust`.
+If you are installing Impala on a fresh machine, you'll need to initialize postgres. On CentOs 6.5 this can be done by running
+
+    sudo service postgresql initdb
+
+You need to make a configurations change to allow Hbase and the Hive metastore to functions correctly. Edit the following file as root.
+
+On Ubuntu 14.04
+    
+    /etc/postgresql/*/main/pg_hba.conf
+
+On CentOs 6.5
+
+    /var/lib/pgsql/data/pg_hba.conf
+
+In the following lines at the end of the file, change `peer` or `ident` to `trust`.
 
     # Database administrative login by UNIX sockets
     local   all         all                          ident
@@ -65,6 +89,8 @@ Then, at the `postgres` command prompt:
 
 Put these in your `.bashrc` or elsewhere:
 
+On Ubuntu 14.04
+
     export JAVA_HOME=/usr/lib/jvm/java-7-oracle
     export IMPALA_HOME=<path to Impala>
     export BOOST_LIBRARYDIR=/usr/lib/x86_64-linux-gnu
@@ -73,6 +99,10 @@ Put these in your `.bashrc` or elsewhere:
     export M2_HOME=/usr/local/apache-maven-3.0.5
     export M2=$M2_HOME/bin  
     export PATH=$M2:$PATH
+
+On CentOs 6.5
+
+    export BOOST_ROOT=/usr/local
 
 ---
 ### Add a path for HDFS domain sockets
