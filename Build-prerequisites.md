@@ -28,6 +28,19 @@ On CentOs 6.5
     sudo pip-python install allpairs pytest pytest-xdist paramiko texttable prettytable sqlparse psutil==0.7.1 pywebhdfs gitpython jenkinsapi
 ---
 
+##### Configuring Boost
+Newer versions of boost need to be configured to work with Impala. Impala relies on certain boost libraries ending with a "-mt" extension. You need to add symlinks to boost_filesystem, boost_regex, and boost_system. 
+
+On Ubuntu 14.04
+
+    cd /usr/lib/x86_64-linux-gnu
+    sudo ln -s libboost_filesystem.so libboost_filesystem-mt.so
+    sudo ln -s libboost_filesystem.a libboost_filesystem-mt.a
+    sudo ln -s libboost_system.so libboost_system-mt.so
+    sudo ln -s libboost_system.a libboost_system-mt.a
+    sudo ln -s libboost_regex.so libboost_regex-mt.so
+    sudo ln -s libboost_regex.a libboost_regex-mt.a
+
 ##### Configuring Postgresql
 If you are installing Impala on a fresh machine, you'll need to initialize postgres. On CentOs 6.5 this can be done by running
 
