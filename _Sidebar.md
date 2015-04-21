@@ -6,6 +6,7 @@
 - [[Contributing to Impala]]
 - [[Using Gerrit to submit and review patches]]
 - [[How to build Impala]]
+- [[Dev docker image|https://registry.hub.docker.com/u/cloudera/impala-dev/]]
 
 ### Useful Links
 - [[Impala JIRA|http://issues.cloudera.org/browse/IMPALA]]
