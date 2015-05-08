@@ -3,6 +3,7 @@
 - [[Welcome|Home]]
 
 ### For Developers
+- [[Documentation|http://impala.io/doc/html/index.html]]
 - [[Contributing to Impala]]
 - [[Using Gerrit to submit and review patches]]
 - [[How to build Impala]]
