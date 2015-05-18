@@ -42,7 +42,7 @@ To fully rebuild the Java-side frontend, run:
 
 ### Starting supporting services
 
-    ${IMPALA_HOME}/bin/testdata/run-all.sh
+    ${IMPALA_HOME}/testdata/bin/run-all.sh
 
 This script starts a full set of local services including HDFS, HBase, Hive and ZooKeeper, amongst other things. If you have trouble starting this script, check the log files in `${IMPALA_HOME}/cluster_logs/` for clues.
 
