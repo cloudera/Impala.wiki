@@ -18,7 +18,7 @@ On CentOs 6.5, [this page has a good guide.](https://www.digitalocean.com/commun
 ### Required packages
 On Ubuntu 14.04
     
-    sudo apt-get install git build-essential cmake bison flex pkg-config libsasl2-dev autoconf automake libtool maven subversion doxygen libbz2-dev zlib1g-dev  python-setuptools python-dev libssl-dev libboost-all-dev postgresql liblzo2-dev lzop -y
+    sudo apt-get install git build-essential cmake bison flex pkg-config libsasl2-dev autoconf automake libtool maven subversion doxygen libbz2-dev zlib1g-dev python-pip python-setuptools python-dev libssl-dev libboost-all-dev postgresql liblzo2-dev lzop -y
     sudo pip install allpairs pytest pytest-xdist paramiko texttable prettytable sqlparse psutil==0.7.1 pywebhdfs gitpython jenkinsapi
 
 On CentOs 6.5
