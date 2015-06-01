@@ -123,7 +123,7 @@ On CentOs 6.5
 ### Add a path for HDFS domain sockets
 
     sudo mkdir /var/lib/hadoop-hdfs/
-    sudo chown ubuntu hadoop-hdfs/
+    sudo chown <user> /var/lib/hadoop-hdfs/
 
 ----
 ### Enable password-less SSH for HBase
