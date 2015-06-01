@@ -70,6 +70,8 @@ In the following lines at the end of the file, change `peer` or `ident` to `trus
     # IPv6 local connections:
     host    all         all         ::1/128               md5
 
+To make Postgres aware of these changes, either restart the service or run: pg_ctl reload
+
 ##### Creating the Hive metastore user
     sudo -u postgres psql postgres
 
