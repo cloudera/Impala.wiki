@@ -126,6 +126,10 @@ On CentOs 6.5
 
     sudo mkdir /var/lib/hadoop-hdfs/
     sudo chown <user> /var/lib/hadoop-hdfs/
+----
+### Start local ssh server
+
+    sudo service ssh start
 
 ----
 ### Enable password-less SSH for HBase
