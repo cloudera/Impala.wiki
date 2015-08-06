@@ -1,12 +1,3 @@
-## Published by the Impala team
-
-* [[Impala: A Modern, Open-Source SQL Engine for Hadoop|http://www.cidrdb.org/cidr2015/Papers/CIDR15_Paper28.pdf]] - _Kornacker et. al., CIDR 2015_
-* [[Runtime Code Generation in Cloudera Impala|http://sites.computer.org/debull/A14mar/p31.pdf]] - _Wanderman-Milne and Li, Bulletin of the IEEE Computer Society Technical Committee on Data Engineering, 2014_
-
-## Other Impala publications
-
-* [[SQL-on-Hadoop: Full Circle Back to Shared-Nothing Database Architectures|http://pages.cs.wisc.edu/~floratou/SQLOnHadoop.pdf]] - _Floratou et. al., VLDB 2014_
-
 ## Introduction to (Impala-like) database systems
 
 [[Architecture of a Database System|http://db.cs.berkeley.edu/papers/fntdb07-architecture.pdf]] (Hellerstein, Stonebraker, Hamilton)
@@ -28,3 +19,13 @@
 [[Dremel: Interactive Analysis of Web-Scale Datasets|http://www.cs.cmu.edu/~pavlo/courses/fall2013/static/papers/p330-melnik.pdf]] (Melnik et. al.)
 
 [[The MADlib Analytics Library|http://db.cs.berkeley.edu/cs286/papers/madlib-vldb2012.pdf]] (Hellerstein et. al.)
+
+## Published by the Impala team
+
+* [[Impala: A Modern, Open-Source SQL Engine for Hadoop|http://www.cidrdb.org/cidr2015/Papers/CIDR15_Paper28.pdf]] - _Kornacker et. al., CIDR 2015_
+* [[Runtime Code Generation in Cloudera Impala|http://sites.computer.org/debull/A14mar/p31.pdf]] - _Wanderman-Milne and Li, Bulletin of the IEEE Computer Society Technical Committee on Data Engineering, 2014_
+
+## Other Impala publications
+
+* [[SQL-on-Hadoop: Full Circle Back to Shared-Nothing Database Architectures|http://pages.cs.wisc.edu/~floratou/SQLOnHadoop.pdf]] - _Floratou et. al., VLDB 2014_
+
