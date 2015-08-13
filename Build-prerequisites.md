@@ -41,6 +41,16 @@ On Ubuntu 14.04
     sudo ln -s libboost_regex.so libboost_regex-mt.so
     sudo ln -s libboost_regex.a libboost_regex-mt.a
 
+On CentOS 6.5
+
+    cd /usr/local/lib
+    sudo ln -s libboost_filesystem.so libboost_filesystem-mt.so
+    sudo ln -s libboost_filesystem.a libboost_filesystem-mt.a
+    sudo ln -s libboost_system.so libboost_system-mt.so
+    sudo ln -s libboost_system.a libboost_system-mt.a
+    sudo ln -s libboost_regex.so libboost_regex-mt.so
+    sudo ln -s libboost_regex.a libboost_regex-mt.a
+
 ##### Configuring Postgresql
 If you are installing Impala on a fresh machine, you'll need to initialize postgres. On CentOs 6.5 this can be done by running
 
