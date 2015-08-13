@@ -15,7 +15,7 @@ Make sure you have set up the Impala environment by running from the root of you
 
 The first time only, do:
 
-    ${IMPALA_HOME}/buildall.sh -skiptests -build_shared_libs -format
+    ${IMPALA_HOME}/buildall.sh -noclean -skiptests -build_shared_libs -format
 
 The `-format` parameter tells the script to create the Hive metastore and format the HDFS namenode, as well as produce the configuration for the rest of the cluster.
 
