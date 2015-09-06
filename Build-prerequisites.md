@@ -99,7 +99,7 @@ Then, at the `postgres` command prompt:
     cd llvm-3.3.src/tools/
     svn co http://llvm.org/svn/llvm-project/cfe/tags/RELEASE_33/final/ clang
     cd ../projects/
-    svn co http://llvm.org/svn/llvm-project/compiler-rt/tags/RELEASE_33/final
+    svn co http://llvm.org/svn/llvm-project/compiler-rt/tags/RELEASE_33/final compiler-rt
     cd ..
     ./configure --with-pic
     make -j4 REQUIRES_RTTI=1
