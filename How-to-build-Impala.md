@@ -1,5 +1,7 @@
 First make sure you have all the [[prerequisites|Build prerequisites]] for Impala installed and ready.
 
+If compilation fails, check if the issue is listed on the [[Problems During Compilation|Problems-During-Compilation]] page.
+
 ## Checkout Impala locally
 
     git clone  https://github.com/cloudera/Impala.git
