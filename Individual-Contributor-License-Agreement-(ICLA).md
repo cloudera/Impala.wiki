@@ -10,7 +10,7 @@ This license is for your protection as a Contributor as well as the
 protection of Cloudera and its users; it does not change your rights
 to use your own Contributions for any other purpose.  If you have not
 already done so, please complete and send an original signed Agreement
-to Cloudera, Inc., 1001 Page Mill Rd, Palo Alto, CA 94305, U.S.A. If
+to Cloudera, Inc., 1001 Page Mill Rd, Palo Alto, CA 94305, U.S.A, or by e-mail to [cla@cloudera.com ](mailto:cla@cloudera.com ). If
 necessary, you may send it by facsimile to Cloudera at 1-888-789-1488.
 Please read this document carefully before signing and keep a copy for
 your records.
