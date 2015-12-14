@@ -19,7 +19,13 @@ The first time only, do:
 
     ${IMPALA_HOME}/buildall.sh -noclean -skiptests -build_shared_libs -format
 
-The `-format` parameter tells the script to create the Hive metastore and format the HDFS namenode, as well as produce the configuration for the rest of the cluster.
+The `-format` parameter tells the script to create the Hive metastore and format the HDFS namenode, as well as produce the configuration for the rest of the cluster. Internally, Impala uses CMake as a build configuration tool, so you can invoke the `cmake` command manually to pass a custom set of parameters to cmake. The typical command line would look like this from the Impala root directory:
+
+    cmake . -DCMAKE_BUILD_TYPE=Debug -DBUILD_SHARED_LIBS=ON -DCMAKE_TOOLCHAIN_FILE=./cmake_modules/toolchain.cmake
+
+To use a different build generator, like for example Ninja pass the `-G` flag like this:
+
+   cmake . -GNinja -DCMAKE_BUILD_TYPE=Debug -DBUILD_SHARED_LIBS=ON -DCMAKE_TOOLCHAIN_FILE=./cmake_modules/toolchain.cmake
 
 ##### Building Impala subsequently
 
