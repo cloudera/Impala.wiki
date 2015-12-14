@@ -35,9 +35,15 @@ After this, you can use
 
 ##### Building the backend only
 
-If you've only changed the backend (i.e. C++) code, you don't have to do a full `buildall.sh`. Instead, you can use:
+If you've only changed the backend (i.e. C++) code, you don't have to do a full `buildall.sh`. Instead, you can simply invoke `make` by default. If you need to change your backend build configuration you can call either
 
-    ${IMPALA_HOME}/bin/make_debug.sh [-notests] -build_shared_libs
+    ${IMPALA_HOME}/bin/make_debug.sh [-notests]
+
+or 
+
+    ${IMPALA_HOME}/bin/make_release.sh [-notests]
+
+These two commands will reconfigure Impala with the appropriate parameters.
 
 ##### Building the frontend only
 
