@@ -25,7 +25,7 @@ The `-format` parameter tells the script to create the Hive metastore and format
 
 To use a different build generator, like for example Ninja pass the `-G` flag like this:
 
-   cmake . -GNinja -DCMAKE_BUILD_TYPE=Debug -DBUILD_SHARED_LIBS=ON -DCMAKE_TOOLCHAIN_FILE=./cmake_modules/toolchain.cmake
+    cmake . -GNinja -DCMAKE_BUILD_TYPE=Debug -DBUILD_SHARED_LIBS=ON -DCMAKE_TOOLCHAIN_FILE=./cmake_modules/toolchain.cmake
 
 ##### Building Impala subsequently
 
