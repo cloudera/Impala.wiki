@@ -149,3 +149,10 @@ On CentOs 6.5
     cat ~/.ssh/id_dsa.pub >> ~/.ssh/authorized_keys
 
 ---
+### Setup NTP for Kudu
+
+On CentOS 7
+
+    yum install ntp
+    systemctl start ntpd
+---
