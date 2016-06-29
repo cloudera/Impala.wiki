@@ -46,7 +46,7 @@ Gerrit keeps track of different patches by generating a unique `Change-Id` that 
 Gerrit provides a "pre-commit hook" that automates `Change-Id` generation. Installing it is very easy:
 
     cd ${IMPALA_HOME}
-    curl -o .git/hooks/commit-msg http://gerrit.cloudera.org:8080/tools/hooks/commit-msg
+    curl -o .git/hooks/commit-msg https://gerrit.cloudera.org/tools/hooks/commit-msg
     chmod u+x .git/hooks/commit-msg
 
 After the hook is installed, every commit you make will get its own `Change-Id`. Without it, Gerrit will reject all patches.
