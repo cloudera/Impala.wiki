@@ -38,7 +38,7 @@ We may sometimes decide not to accept a proposed feature or bugfix. This does no
 
 Now start coding! As you are writing your patch, please keep the following things in mind:
 
-First, please follow the [C++ style guide](http://google-styleguide.googlecode.com/svn/trunk/cppguide.html). We are sticklers for adherence to the guide (with a couple of exceptions), and we won’t accept any patch that needs work in this regard. For Java and Python we do not have formal guides yet (writing one would be an excellent contribution!); please try to follow the standards set by existing code. We will help you with this when your patch is reviewed.
+First, please follow the [C++ style guide](https://google.github.io/styleguide/cppguide.html). We are sticklers for adherence to the guide (with a couple of exceptions), and we won’t accept any patch that needs work in this regard. For Java and Python we do not have formal guides yet (writing one would be an excellent contribution!); please try to follow the standards set by existing code. We will help you with this when your patch is reviewed.
 
 Second, please include tests with your patch. If your patch does not include tests, it will not be accepted. If you are unsure how to write tests for a particular component, please ask on the impala-dev mailing list for guidance. 
 
