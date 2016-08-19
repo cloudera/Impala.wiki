@@ -22,12 +22,12 @@ Gerrit works by keeping a Git repository for all the projects it maintains, incl
 
 Submitting a patch to Gerrit is therefore exactly the same as 'pushing' a sequence of commits to a remote Git repository:
 
-    git push gerrit HEAD:refs/for/cdh5-trunk
+    git push gerrit HEAD:refs/for/master
 
 To set up Gerrit as a git remote for your Impala repository, do the following:
 
     cd ${IMPALA_HOME}
-    git remote add gerrit ssh://<your-github-username>@gerrit.cloudera.org:29418/Impala
+    git remote add gerrit ssh://<your-github-username>@gerrit.cloudera.org:29418/Impala-ASF
 
 ## Submitting a patch
 
@@ -53,13 +53,13 @@ After the hook is installed, every commit you make will get its own `Change-Id`.
 
 ### Submitting a patch
 
-To submit a patch for review, you should push it to a Gerrit-specific 'branch' on the Gerrit remote. That branch has the form `refs/for/<branch-name>`. For the vast majority of patches the target branch will be `cdh5-trunk`, which is where all mainline development happens. During releases, Cloudera engineers may push commits to a specific release branch, however most new development will happen on trunk.
+To submit a patch for review, you should push it to a Gerrit-specific 'branch' on the Gerrit remote. That branch has the form `refs/for/<branch-name>`. For the vast majority of patches the target branch will be `master`, which is where all mainline development happens. During releases, Cloudera engineers may push commits to a specific release branch, however most new development will happen on trunk.
 
 One thing to note is that Gerrit will submit **all** patches between the `HEAD` of the target branch and your current branch's `HEAD` for review. So:
 
-    git push gerrit HEAD:refs/for/cdh5-trunk
+    git push gerrit HEAD:refs/for/master
 
-... will push all commits between `gerrit/cdh5-trunk` and your `HEAD`. Please therefore make _certain_ that you are only pushing the commits you want reviewed: every separate commit translates to an e-mail in everyone's inbox!
+... will push all commits between `gerrit/master` and your `HEAD`. Please therefore make _certain_ that you are only pushing the commits you want reviewed: every separate commit translates to an e-mail in everyone's inbox!
 
 ## Git and Gerrit etiquette
 
