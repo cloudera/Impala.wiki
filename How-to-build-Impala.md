@@ -1,1 +1,1 @@
-**These instructions are out of date. See [Building Impala on the Apache Wiki](https://cwiki.apache.org/confluence/display/IMPALA/Building+Impala)**
+**See [Building Impala on the Apache Wiki](https://cwiki.apache.org/confluence/display/IMPALA/Building+Impala)**
