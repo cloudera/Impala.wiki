@@ -1,1 +1,1 @@
-Moved to [https://cwiki.apache.org/confluence/display/IMPALA/Impala+Presentations%2C+Papers+and+Blog+Posts](Apache Impala Wiki)
+Moved to https://cwiki.apache.org/confluence/display/IMPALA/Impala+Presentations%2C+Papers+and+Blog+Posts
